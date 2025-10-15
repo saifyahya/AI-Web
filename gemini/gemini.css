@@ -1,0 +1,302 @@
+/* Variables for Positivus Design Colors */
+:root {
+    --color-primary: #191A23; /* Black/Dark Gray */
+    --color-secondary: #B9FF66; /* Acidic Green */
+    --color-background: #FFFFFF; /* White */
+    --color-light-bg: #F3F3F3; /* Off-White/Light Gray */
+    /* Font family placeholders - using Google Fonts from HTML for better look */
+    --font-primary: 'IBM Plex Sans', sans-serif; 
+    --font-serif: 'Playfair Display', serif;
+}
+
+/* Base Styles (The Positivus style uses a strong focus on borders and contrast) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-primary);
+    background-color: var(--color-background);
+    color: var(--color-primary);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-serif);
+    margin-bottom: 0.5em;
+}
+
+/* Header & Navigation */
+.main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: var(--color-primary);
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-button {
+    padding: 10px 20px;
+    border: 1px solid var(--color-primary);
+    border-radius: 12px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-button:hover {
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    border-color: var(--color-primary);
+}
+
+.menu-toggle {
+    display: none; /* Hidden on desktop */
+    background: none;
+    border: none;
+    font-size: 1.5em;
+    cursor: pointer;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 80px 0 120px 0;
+}
+
+.hero-section h1 {
+    font-size: 3.5em;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+.hero-section p {
+    font-size: 1.2em;
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+    transition: background-color 0.3s, color 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+}
+
+.hero-image-placeholder {
+    width: 100%;
+    height: 350px;
+    background-color: var(--color-light-bg);
+    border-radius: 12px;
+    margin-top: 40px;
+    /* Add a border as seen in the design */
+    border: 1px solid var(--color-primary);
+}
+
+/* Services Section */
+.services-section {
+    padding: 60px 0;
+    background-color: var(--color-light-bg);
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.service-card {
+    background-color: var(--color-background);
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid var(--color-primary);
+    transition: transform 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.service-card h3 {
+    font-family: var(--font-primary);
+    font-size: 1.5em;
+    margin-bottom: 20px;
+}
+
+.service-card a {
+    color: var(--color-secondary);
+    font-weight: bold;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+/* Working Process Section */
+.process-section {
+    padding: 60px 0;
+}
+
+.process-step {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--color-light-bg);
+}
+
+.process-step:last-child {
+    border-bottom: none;
+}
+
+.step-number {
+    font-size: 1.5em;
+    font-family: var(--font-serif);
+    padding: 10px;
+    border: 1px solid var(--color-primary);
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+.step-title {
+    font-size: 1.8em;
+    font-family: var(--font-primary);
+}
+
+/* Contact Section (CTA) - Reverse contrast as in design */
+.cta-contact-section {
+    padding: 80px 0;
+    text-align: center;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+}
+
+.cta-contact-section h2, .cta-contact-section p {
+    color: var(--color-background);
+}
+
+.cta-contact-section h2 {
+    font-size: 2.5em;
+}
+
+.cta-contact-section form {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.cta-contact-section input[type="email"] {
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid var(--color-secondary);
+    width: 350px;
+    font-size: 1em;
+}
+
+/* Footer */
+.main-footer {
+    padding: 20px 0;
+    text-align: center;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-top: 5px solid var(--color-secondary);
+}
+
+/* * -------------------
+ * RESPONSIVENESS (Mobile-First)
+ * -------------------
+ */
+
+@media (max-width: 768px) {
+    /* Header Toggle */
+    .main-nav ul {
+        display: none; /* Hide by default on mobile */
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 70px; /* Below the header */
+        left: 0;
+        background-color: var(--color-background);
+        padding: 10px 0;
+        border-top: 1px solid var(--color-light-bg);
+        z-index: 10;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .main-nav ul.is-open {
+        display: flex; /* Show when toggled */
+    }
+
+    .main-nav li {
+        text-align: center;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .menu-toggle {
+        display: block; /* Show menu icon on mobile */
+    }
+
+    /* Adjust main sections */
+    .hero-section h1 {
+        font-size: 2.2em;
+    }
+    
+    .cta-contact-section form {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .cta-contact-section input[type="email"] {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .nav-button {
+        display: block; /* Make button full width in mobile menu */
+        margin: 10px auto;
+        width: 80%;
+    }
+}
